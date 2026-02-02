@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trouve ton jeu de voitures</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚗 Trouve ton jeu de voitures</h1>
+            <p class="subtitle">Sélectionne tes voitures préférées et découvre dans quels jeux elles sont disponibles !</p>
+        </header>
+
+        <section class="search-section">
+            <input type="text" id="search-input" placeholder="Rechercher une voiture (ex: Ferrari, Lamborghini...)">
+        </section>
+
+        <section class="filters-section">
+            <h2>Filtrer par marque</h2>
+            <div id="brand-filters" class="brand-filters"></div>
+        </section>
+
+        <section class="cars-section">
+            <h2>Sélectionne tes voitures <span id="selected-count">(0 sélectionnées)</span></h2>
+            <div id="cars-list" class="cars-list"></div>
+        </section>
+
+        <section class="results-section" id="results-section" style="display: none;">
+            <h2>🎮 Jeux recommandés</h2>
+            <div id="results-list" class="results-list"></div>
+        </section>
+
+        <button id="find-games-btn" class="find-games-btn">Trouver les jeux</button>
+    </div>
+
+    <!-- Modal pour afficher l'image de la voiture -->
+    <div id="car-modal" class="car-modal">
+        <div class="car-modal-content">
+            <span class="car-modal-close">&times;</span>
+            <img id="car-modal-image" src="" alt="">
+            <h3 id="car-modal-title"></h3>
+            <p id="car-modal-loading">Chargement de l'image...</p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
