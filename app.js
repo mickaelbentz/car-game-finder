@@ -1,7 +1,7 @@
 // Base de données des jeux et leurs voitures
 const gamesData = {
     "Asphalt 9: Legends": {
-        image: "https://play-lh.googleusercontent.com/7sOG7V6hGLGKrDv1z3-qOg3Hj3JpT5bXCXPcggPKhpKXLMT5e-qx_0JK8zQaG7Bz4LE=w240-h480-rw",
+        image: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/45/6c/33/456c3364-cbbb-87b4-21c6-fa4885a1f849/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
         cars: [
             "Ferrari LaFerrari", "Ferrari 488 GTB", "Ferrari F8 Tributo", "Ferrari SF90 Stradale",
             "Lamborghini Huracán", "Lamborghini Aventador", "Lamborghini Centenario", "Lamborghini Terzo Millennio",
@@ -22,7 +22,7 @@ const gamesData = {
         ]
     },
     "Real Racing 3": {
-        image: "https://play-lh.googleusercontent.com/vV-gZbQPgB9mHYkJN3a6N3SRy9KThPy7X6CLMK6B82bP4j3HZYwLZLqfN8GRc3Vq=w240-h480-rw",
+        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Real_Racing_3_logo.png/480px-Real_Racing_3_logo.png",
         cars: [
             "Ferrari 488 GTB", "Ferrari LaFerrari", "Ferrari F12berlinetta", "Ferrari 458 Italia",
             "Lamborghini Huracán", "Lamborghini Aventador", "Lamborghini Gallardo",
@@ -43,7 +43,7 @@ const gamesData = {
         ]
     },
     "Need for Speed No Limits": {
-        image: "https://play-lh.googleusercontent.com/n1R3h5I9RPc_xL3WZCrLlE4e5SMrPJ4F6IFeC7L5pPLU3F8VYNdVwQGGdSHKWNfzjA=w240-h480-rw",
+        image: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/e1/dc/16e1dc8b-0daf-ed9b-51bc-3f0205724f5d/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
         cars: [
             "Ferrari 458 Italia", "Ferrari LaFerrari", "Ferrari F40",
             "Lamborghini Huracán", "Lamborghini Aventador", "Lamborghini Diablo",
@@ -65,7 +65,7 @@ const gamesData = {
         ]
     },
     "CSR Racing 2": {
-        image: "https://play-lh.googleusercontent.com/HMGpsVK0XJDhWPHYI2iKFCEwP1SZHJiYAYnhQnJNOF9S6fG7S6XCCvCcZfN7NYUoC_o=w240-h480-rw",
+        image: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/10/8b/46108bef-3dea-e06e-0afb-36d611d0a503/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
         cars: [
             "Ferrari 488 GTB", "Ferrari LaFerrari", "Ferrari F12", "Ferrari 812 Superfast",
             "Lamborghini Huracán", "Lamborghini Aventador", "Lamborghini Sián",
@@ -86,7 +86,7 @@ const gamesData = {
         ]
     },
     "CarX Drift Racing 2": {
-        image: "https://play-lh.googleusercontent.com/u5LBRA7bU85PE1AXVjGFBPXvJ5IyEcK1GJU3wvQ7HQBVR-DH-vAYCHxPJM7CcLsIlg=w240-h480-rw",
+        image: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/e9/06/04e906ab-e18d-2a5b-0459-1eadec726059/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
         cars: [
             "Nissan GT-R", "Nissan Skyline GT-R", "Nissan Silvia S15", "Nissan 350Z", "Nissan 370Z",
             "Toyota Supra", "Toyota AE86", "Toyota GT86", "Toyota Chaser",
@@ -104,7 +104,7 @@ const gamesData = {
         ]
     },
     "Forza Street": {
-        image: "https://play-lh.googleusercontent.com/E3QoGtN6X5Y1vLgQGH0CzgE2IVXL6lQfGZDmMAqIGGYfqTl5LAg0h0b0mTkVXHEqLHE=w240-h480-rw",
+        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Forza_Horizon_5_cover.jpg/480px-Forza_Horizon_5_cover.jpg",
         cars: [
             "Ferrari 458 Italia", "Ferrari LaFerrari",
             "Lamborghini Huracán", "Lamborghini Aventador",
@@ -167,12 +167,12 @@ const brandLogos = {
     "Acura": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Acura_logo.svg/200px-Acura_logo.svg.png",
     "Aston": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Aston_Martin_wordmark.svg/200px-Aston_Martin_wordmark.svg.png",
     "Audi": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Audi-Logo_2016.svg/200px-Audi-Logo_2016.svg.png",
-    "BMW": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/BMW.svg/200px-BMW.svg.png",
-    "Bugatti": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Bugatti_logo.svg/200px-Bugatti_logo.svg.png",
+    "BMW": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/BMW_logo_%28gray%29.svg/200px-BMW_logo_%28gray%29.svg.png",
+    "Bugatti": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Bugatti_wordmark.svg/200px-Bugatti_wordmark.svg.png",
     "Chevrolet": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Chevrolet_simple_logo.svg/200px-Chevrolet_simple_logo.svg.png",
     "Dodge": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Dodge_2022_logo.svg/200px-Dodge_2022_logo.svg.png",
     "Ferrari": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Ferrari_wordmark.svg/200px-Ferrari_wordmark.svg.png",
-    "Ford": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Ford_logo_flat.svg/200px-Ford_logo_flat.svg.png",
+    "Ford": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Ford_Motor_Company_Logo.svg/200px-Ford_Motor_Company_Logo.svg.png",
     "Hennessey": "https://upload.wikimedia.org/wikipedia/en/thumb/0/0a/Hennessey_Performance_Engineering_logo.png/200px-Hennessey_Performance_Engineering_logo.png",
     "Honda": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Honda.svg/200px-Honda.svg.png",
     "Infiniti": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Infiniti_logo.svg/200px-Infiniti_logo.svg.png",
@@ -207,7 +207,6 @@ const searchInput = document.getElementById('search-input');
 const brandFilters = document.getElementById('brand-filters');
 const carsList = document.getElementById('cars-list');
 const selectedCount = document.getElementById('selected-count');
-const findGamesBtn = document.getElementById('find-games-btn');
 const resultsSection = document.getElementById('results-section');
 const resultsList = document.getElementById('results-list');
 
@@ -217,7 +216,6 @@ function init() {
     renderCarsList(allCars);
 
     searchInput.addEventListener('input', handleSearch);
-    findGamesBtn.addEventListener('click', findGames);
 }
 
 // Afficher les filtres de marques avec logos
@@ -401,6 +399,8 @@ function toggleCarSelection(carName, element) {
     }
 
     updateSelectedCount();
+    // Mise à jour dynamique des résultats
+    findGames();
 }
 
 // Mettre à jour le compteur
@@ -410,8 +410,9 @@ function updateSelectedCount() {
 
 // Trouver les jeux
 function findGames() {
+    // Si aucune voiture sélectionnée, cacher les résultats
     if (selectedCars.size === 0) {
-        alert('Sélectionne au moins une voiture !');
+        resultsSection.style.display = 'none';
         return;
     }
 
@@ -420,7 +421,8 @@ function findGames() {
     for (const game in gamesData) {
         const matchingCars = gamesData[game].cars.filter(car => selectedCars.has(car));
 
-        if (matchingCars.length > 0) {
+        // Seulement si TOUTES les voitures sélectionnées sont dans le jeu
+        if (matchingCars.length === selectedCars.size) {
             results.push({
                 name: game,
                 image: gamesData[game].image,
