@@ -1,6 +1,7 @@
 // Base de données des jeux et leurs voitures
 const gamesData = {
     "Asphalt 9: Legends": {
+        image: "https://play-lh.googleusercontent.com/7sOG7V6hGLGKrDv1z3-qOg3Hj3JpT5bXCXPcggPKhpKXLMT5e-qx_0JK8zQaG7Bz4LE=w240-h480-rw",
         cars: [
             "Ferrari LaFerrari", "Ferrari 488 GTB", "Ferrari F8 Tributo", "Ferrari SF90 Stradale",
             "Lamborghini Huracán", "Lamborghini Aventador", "Lamborghini Centenario", "Lamborghini Terzo Millennio",
@@ -21,6 +22,7 @@ const gamesData = {
         ]
     },
     "Real Racing 3": {
+        image: "https://play-lh.googleusercontent.com/vV-gZbQPgB9mHYkJN3a6N3SRy9KThPy7X6CLMK6B82bP4j3HZYwLZLqfN8GRc3Vq=w240-h480-rw",
         cars: [
             "Ferrari 488 GTB", "Ferrari LaFerrari", "Ferrari F12berlinetta", "Ferrari 458 Italia",
             "Lamborghini Huracán", "Lamborghini Aventador", "Lamborghini Gallardo",
@@ -41,6 +43,7 @@ const gamesData = {
         ]
     },
     "Need for Speed No Limits": {
+        image: "https://play-lh.googleusercontent.com/n1R3h5I9RPc_xL3WZCrLlE4e5SMrPJ4F6IFeC7L5pPLU3F8VYNdVwQGGdSHKWNfzjA=w240-h480-rw",
         cars: [
             "Ferrari 458 Italia", "Ferrari LaFerrari", "Ferrari F40",
             "Lamborghini Huracán", "Lamborghini Aventador", "Lamborghini Diablo",
@@ -62,6 +65,7 @@ const gamesData = {
         ]
     },
     "CSR Racing 2": {
+        image: "https://play-lh.googleusercontent.com/HMGpsVK0XJDhWPHYI2iKFCEwP1SZHJiYAYnhQnJNOF9S6fG7S6XCCvCcZfN7NYUoC_o=w240-h480-rw",
         cars: [
             "Ferrari 488 GTB", "Ferrari LaFerrari", "Ferrari F12", "Ferrari 812 Superfast",
             "Lamborghini Huracán", "Lamborghini Aventador", "Lamborghini Sián",
@@ -82,6 +86,7 @@ const gamesData = {
         ]
     },
     "CarX Drift Racing 2": {
+        image: "https://play-lh.googleusercontent.com/u5LBRA7bU85PE1AXVjGFBPXvJ5IyEcK1GJU3wvQ7HQBVR-DH-vAYCHxPJM7CcLsIlg=w240-h480-rw",
         cars: [
             "Nissan GT-R", "Nissan Skyline GT-R", "Nissan Silvia S15", "Nissan 350Z", "Nissan 370Z",
             "Toyota Supra", "Toyota AE86", "Toyota GT86", "Toyota Chaser",
@@ -99,6 +104,7 @@ const gamesData = {
         ]
     },
     "Forza Street": {
+        image: "https://play-lh.googleusercontent.com/E3QoGtN6X5Y1vLgQGH0CzgE2IVXL6lQfGZDmMAqIGGYfqTl5LAg0h0b0mTkVXHEqLHE=w240-h480-rw",
         cars: [
             "Ferrari 458 Italia", "Ferrari LaFerrari",
             "Lamborghini Huracán", "Lamborghini Aventador",
@@ -417,6 +423,7 @@ function findGames() {
         if (matchingCars.length > 0) {
             results.push({
                 name: game,
+                image: gamesData[game].image,
                 matchCount: matchingCars.length,
                 matchingCars: matchingCars
             });
@@ -449,12 +456,15 @@ function renderResults(results) {
         div.className = 'game-card';
 
         div.innerHTML = `
-            <div class="game-header">
-                <span class="game-name">${result.name}</span>
-                <span class="game-match">${result.matchCount} voiture${result.matchCount > 1 ? 's' : ''}</span>
-            </div>
-            <div class="game-cars">
-                ${result.matchingCars.map(car => `<span class="game-car-tag">${car}</span>`).join('')}
+            <img src="${result.image}" alt="${result.name}" class="game-image" onerror="this.style.display='none'">
+            <div class="game-content">
+                <div class="game-header">
+                    <span class="game-name">${result.name}</span>
+                    <span class="game-match">${result.matchCount} voiture${result.matchCount > 1 ? 's' : ''}</span>
+                </div>
+                <div class="game-cars">
+                    ${result.matchingCars.map(car => `<span class="game-car-tag">${car}</span>`).join('')}
+                </div>
             </div>
         `;
 

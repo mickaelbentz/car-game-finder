@@ -312,11 +312,27 @@ h2 {
     border-radius: 15px;
     padding: 20px;
     transition: all 0.3s ease;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
 }
 
 .game-card:hover {
     background: rgba(255, 255, 255, 0.12);
     transform: translateX(5px);
+}
+
+.game-image {
+    width: 80px;
+    height: 80px;
+    border-radius: 15px;
+    object-fit: cover;
+    flex-shrink: 0;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.game-content {
+    flex: 1;
 }
 
 .game-header {
